@@ -31,4 +31,26 @@
 ---
 
 ## 📂 프로젝트 구조
+backend/
+├── app/
+│ ├── init.py
+│ ├── main.py
+│ ├── database.py
+│ ├── models.py
+│ ├── schemas.py
+│ ├── crud.py
+│ ├── auth_utils.py
+│ └── routes/
+│ ├── auth_route.py
+│ ├── user_route.py
+│ ├── post_route.py
+│ └── comment_route.py
+│
+├── uploads/ # 업로드된 이미지 저장 폴더
+├── community.db # SQLite DB 파일
+└── README.md
+
+
+
+---
 
